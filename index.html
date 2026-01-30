@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BIG SHOT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg,#f2c94c,#f2994a);
+}
+
+.panel{
+  background:#000;
+  width:320px;
+  padding:25px;
+  border-radius:25px;
+  box-shadow:0 0 30px #00ff99;
+  text-align:center;
+  border:2px solid #00ff99;
+}
+
+.logo-box{
+  width:120px;
+  height:120px;
+  margin:0 auto 15px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 0 25px #00ff99;
+  background:#111;
+}
+
+.logo-box img{
+  width:100px;
+  height:100px;
+  border-radius:50%;
+}
+
+h2{
+  color:#fff;
+  margin:15px 0 20px;
+  letter-spacing:2px;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  background:#111;
+  border:1px solid #444;
+  color:#fff;
+  font-size:16px;
+  border-radius:5px;
+  margin-bottom:15px;
+  outline:none;
+}
+
+input:focus{
+  border-color:#00ff99;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  background:#00ff99;
+  border:none;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#00cc77;
+}
+
+.msg{
+  margin-top:15px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="panel">
+
+  <!-- IMAGE EMBEDDED (NO EXTRA FILE NEEDED) -->
+  <div class="logo-box">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAGQCAYAAACAvzbMAAAACXBIWXMAAAsSAAALEgHS3X78AAAgAElEQVR4nOy9eZBcZ33v/1c9..." alt="BIG SHOT">
+  </div>
+
+  <h2>BIG SHOT</h2>
+
+  <input type="password" id="key" placeholder="ENTER KEY">
+
+  <button onclick="login()">LOGIN</button>
+
+  <div class="msg" id="msg"></div>
+
+</div>
+
+<script>
+function login(){
+  var key = document.getElementById("key").value;
+  var msg = document.getElementById("msg");
+
+  if(key === "BIGVIP1"){
+    msg.style.color = "#00ff99";
+    msg.innerHTML = "✔ Login Successful";
+    setTimeout(()=>{
+      window.open("https://t.me/mshacksignel43234","_blank");
+    },800);
+  }else{
+    msg.style.color = "red";
+    msg.innerHTML = "✖ WRONG KEY";
+  }
+}
+</script>
+
+</body>
+</html>
